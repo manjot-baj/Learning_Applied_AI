@@ -6,8 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Model
-chat_model = ChatOpenAI(model="gpt-4", temperature=0.1)
-
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
 # Memory
 chat_history = [
     SystemMessage(content="You are a helpful assistant"),

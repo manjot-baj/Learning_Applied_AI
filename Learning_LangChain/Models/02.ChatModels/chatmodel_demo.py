@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-chat_model = ChatOpenAI(model="gpt-4")
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
 
 result = chat_model.invoke("What is the Capital of India")
 print(result.model_dump_json(indent=2))
@@ -23,9 +23,9 @@ For example, a temperature of 0 would make the model very deterministic, always 
 
 02. max completion tokens to manage tokens(words)
 """
-chat_model = ChatOpenAI(model="gpt-4", temperature=0.5, max_completion_tokens=10)  # Low
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.5, max_completion_tokens=10)  # Low
 chat_model = ChatOpenAI(
-    model="gpt-4", temperature=1.8, max_completion_tokens=10
+    model="gpt-5.6-luna", temperature=1.8, max_completion_tokens=10
 )  # High
 
 result = chat_model.invoke("Suggest me 5 Indian male names")
