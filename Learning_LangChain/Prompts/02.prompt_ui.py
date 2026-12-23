@@ -8,7 +8,7 @@ from langchain_core.prompts import PromptTemplate
 load_dotenv()
 
 # Model
-chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
+chat_model = ChatOpenAI(model="gpt-5.6-luna")
 
 # UI
 st.header("Research Tool")
@@ -60,5 +60,4 @@ if st.button("Summarize"):
     chain = template | chat_model
 
     result = chain.invoke(input_variable_mapping)
-
     st.write(result.content)

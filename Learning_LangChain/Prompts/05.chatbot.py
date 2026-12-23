@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Model
-chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.1)
 # Memory
 chat_history = [
     SystemMessage(content="You are a helpful assistant"),
@@ -21,3 +21,4 @@ while True:
     chat_history.append(AIMessage(content=result.content))
     print("AI: ", result.content)
 print(chat_history)
+
