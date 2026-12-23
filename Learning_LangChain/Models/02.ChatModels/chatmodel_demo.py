@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.1)
 
 result = chat_model.invoke("What is the Capital of India")
 print(result.model_dump_json(indent=2))

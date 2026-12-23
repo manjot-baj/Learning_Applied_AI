@@ -4,7 +4,7 @@ from typing import TypedDict, Annotated, Optional, Literal
 
 load_dotenv()
 
-model = ChatOpenAI(model="gpt-5.6-luna", temperature=0, max_tokens=10)
+model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.1)
 
 
 # schema

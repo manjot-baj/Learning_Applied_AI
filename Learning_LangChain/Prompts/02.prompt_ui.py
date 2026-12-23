@@ -8,7 +8,7 @@ from langchain_core.prompts import PromptTemplate
 load_dotenv()
 
 # Model
-chat_model = ChatOpenAI(model="gpt-5.6-luna")
+chat_model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.1)
 
 # UI
 st.header("Research Tool")
