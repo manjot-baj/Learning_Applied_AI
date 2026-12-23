@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-embedding_model = OpenAIEmbeddings(model="text-embedding-3-large", dimensions=32)
+embedding_model = OpenAIEmbeddings(model="text-embedding-3-small", dimensions=32)
 
 documents = [
     "Mumbai is capital of Maharashtra"
