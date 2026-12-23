@@ -13,5 +13,9 @@ python-dotenv
 numpy
 scikit-learn
 
+# Type Validation
+pydantic
+'pydantic[email]'
+
 # UI
 streamlit

@@ -4,7 +4,7 @@ from typing import TypedDict, Annotated, Optional, Literal
 
 load_dotenv()
 
-model = ChatOpenAI(model="gpt-5.6-luna", temperature=0.1)
+model = ChatOpenAI(model="gpt-5.6-luna", temperature=0)
 
 
 # schema
@@ -47,31 +47,31 @@ print(result)
 # output
 {
     "key_themes": [
-        "Snapdragon 8 Gen 3 processor",
-        "5000mAh battery",
-        "45w fast charging",
-        "S-Pen integration",
-        "200MP camera",
-        "night mode",
-        "100x zoom",
-        "30x zoom",
-        "weight and size",
-        "One UI",
-        "bloatware",
-        "$1,300 price tag",
+        "Performance",
+        "Battery life and charging",
+        "Camera quality and zoom",
+        "S-Pen functionality",
+        "Design and ergonomics",
+        "Software bloatware",
+        "Price",
     ],
-    "summary": "Nitish Singh's review of the Samsung Galaxy S24 Ultra highlights the powerhouse performance, exceptional camera capabilities, and unique S-Pen integration. The device's fast processor, long battery life, and impressive camera features stoodout positively. However, Nitish mentioned concerns about the device's weight, bloatware in Samsung's One UI, and the high price tag.",
+    "summary": "The Samsung Galaxy S24 Ultra is praised as a powerful flagship with excellent gaming and multitasking performance, long battery life, fast charging, a highly capable 200MP camera, and useful S-Pen integration. Its main drawbacks are its large, heavy design, One UI bloatware, and high $1,300 price. Zoom is impressive up to around 30x, but image quality declines beyond that.",
     "sentiment": "pos",
     "pros": [
-        "Insanely powerful processor (great for gaming and productivity)",
-        "Stunning 200MP camera with incredible zoom capabilities",
-        "Long battery life with fast charging",
-        "S-Pen support is unique and useful",
+        "Extremely powerful Snapdragon 8 Gen 3 processor",
+        "Strong performance for gaming, multitasking, and photo editing",
+        "Long-lasting 5000mAh battery",
+        "Convenient 45W fast charging",
+        "Impressive 200MP camera and low-light photography",
+        "Effective zoom for distant subjects, particularly up to 30x",
+        "Useful S-Pen support for notes and sketches",
     ],
     "cons": [
-        "Weight and size makeone-handed use uncomfortable",
-        "Bloatware in Samsung's One UI",
-        "High price tag",
+        "Large and heavy, making one-handed use uncomfortable",
+        "One UI includes unnecessary duplicate Samsung apps and bloatware",
+        "Very expensive at $1,300",
+        "Zoom quality decreases beyond 30x",
+        "S-Pen may be underused by some owners",
     ],
     "name": "Nitish Singh",
 }
